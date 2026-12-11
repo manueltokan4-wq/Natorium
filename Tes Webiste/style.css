@@ -1,0 +1,58 @@
+body {
+    background-color: hwb(0 100% 0%);
+    color: hsl(217, 67%, 46%);
+    font-family: Arial, sans-serif;
+    margin: 55px;
+}
+
+h1 {
+    color: #005096;
+}
+img {
+    border-radius: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    max-width: 100%;
+}
+
+p {
+    line-height: 1.6;
+}
+body.tema-gelap {
+    background-color: #121212;
+    color: #fffafa; }
+/* Membuat kotak kartu profil di tengah layar */
+.kartu {
+    background-color: #ffffff;
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Menyesuaikan warna kartu saat tema gelap aktif */
+body.tema-gelap .kartu {
+    background-color: #1e293b;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Mempercantik tampilan tombol */
+button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.15s, background-color 0.2s;
+}
+
+/* Efek saat kursor diarahkan ke tombol */
+button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
