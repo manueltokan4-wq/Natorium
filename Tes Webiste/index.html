@@ -1,42 +1,118 @@
-<link rel="stylesheet" href="style.css">
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Website Pertamaku</title>
-    <!-- Menghubungkan ke file CSS -->
-    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Impact, sans-serif;
+            background-color: #f0f2f5;
+            color: #333333;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            margin-bottom: 25px;
+        }
+
+        .kartu {
+            background-color: white;
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        img {
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        #tombolSapa {
+            background-color: #2b7de9;
+            color: white;
+        }
+
+        #tombolTema {
+            background-color: #e0e0e0;
+            color: black;
+        }
+
+        #pesanSapaan {
+            font-weight: bold;
+            color: #2b7de9;
+            margin-top: 15px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: gray;
+        }
+
+        body.gelap {
+            background-color: #181818;
+            color: #f1f1f1;
+        }
+
+        body.gelap .kartu {
+            background-color: #242424;
+            border-color: #444;
+        }
+    </style>
 </head>
 <body>
+
     <header>
         <h1>Halo Selamat Datang :3</h1>
-        <p>Kenalin Nama gw Han Sooyoung :D.</p>
+        <p>Kenalin nama saya Mulyadi :D.</p>
     </header>
 
     <main>
-        <section class="kartu">
+        <div class="kartu">
             <h2>Tentang Saya</h2>
             <img src="About You.jpg" alt="Natori" width="220">
-            <p>Saya suka baca komik, main game, dan suka dengar lagu dari Natori O.O </p>
-            <button id="tombolSapa">Klik untuk Sapaan</button>
-<button id="tombolTema">Ganti Tema</button>
-<p id="pesanSapaan"></p>
-        </section>
+            <p>Saya suka baca komik, main game, dan suka dengar lagu Partai perindo O.O</p>
+            
+            <button id="tombolSapa" onclick="sapa()">Klik untuk Sapaan</button>
+            <button id="tombolTema" onclick="gantiTema()">Ganti Tema</button>
+            <p id="pesanSapaan"></p>
+        </div>
+
+        <div class="kartu">
+            <img src="Natori.jpg" alt="Gambar Natori" width="300">
+            <p>
+                Pelajari lebih lanjut di <a href="https://developer.mozilla.org/id/" target="_blank">MDN Web Docs</a>.
+            </p>
+        </div>
     </main>
 
     <footer>
         <p>© made by tls123 tuch.</p>
-     </footer>
+    </footer>
 
-    <img src="Natori.jpg" alt="Gambar Natori" width="300">
+    <script>
+        function sapa() {
+            document.getElementById("pesanSapaan").innerHTML = "Halo Ganteng! Lucu deh kamu!";
+        }
 
-    <p>
-        Pelajari lebih lanjut di <a href="https://developer.mozilla.org/id/" target="_blank">MDN Web Docs</a>.
-    </p>
+        function gantiTema() {
+            document.body.classList.toggle("gelap");
+        }
+    </script>
 
-    <!-- Menghubungkan ke file JavaScript -->
-    <script src="script.js"></script>
 </body>
 </html>
